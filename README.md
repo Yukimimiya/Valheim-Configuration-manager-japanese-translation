@@ -3,6 +3,9 @@ a japanese translation (cfg) file for Valheim Configuration manager
 ## これは何？
 [Valheim Configuration manager](https://new.thunderstore.io/c/valheim/p/shudnal/ConfigurationManager/)の日本語翻訳ファイルです。
 画面のかなりの部分を日本語翻訳しています。バージョン1.1.12に対応しています。
+
+![Valheim-SS-Configuration-Manager03](https://github.com/user-attachments/assets/27f786ec-5dc5-41b0-8a81-bc8fe48f2afa)
+
 ## 使い方
 1. [Valheim Configuration manager](https://new.thunderstore.io/c/valheim/p/shudnal/ConfigurationManager/)をインストールします。
 2. このリポジトリから`cfg`ファイルをダウンロードします。
